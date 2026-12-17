@@ -1,0 +1,14 @@
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\bin\Debug\net9.0\ejemplo5.5.exe
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\bin\Debug\net9.0\ejemplo5.5.deps.json
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\bin\Debug\net9.0\ejemplo5.5.runtimeconfig.json
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\bin\Debug\net9.0\ejemplo5.5.dll
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\bin\Debug\net9.0\ejemplo5.5.pdb
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.GeneratedMSBuildEditorConfig.editorconfig
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.AssemblyInfoInputs.cache
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.AssemblyInfo.cs
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.csproj.CoreCompileInputs.cache
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.dll
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\refint\ejemplo5.5.dll
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.pdb
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ejemplo5.5.genruntimeconfig.cache
+C:\codigo\inter\Cshard\pratica\ejemplo5\ejemplo5.5\obj\Debug\net9.0\ref\ejemplo5.5.dll

@@ -1,0 +1,14 @@
+C:\codigo\inter\Cshard\pratica\ejemplo 4\bin\Debug\net9.0\ejemplo 4.exe
+C:\codigo\inter\Cshard\pratica\ejemplo 4\bin\Debug\net9.0\ejemplo 4.deps.json
+C:\codigo\inter\Cshard\pratica\ejemplo 4\bin\Debug\net9.0\ejemplo 4.runtimeconfig.json
+C:\codigo\inter\Cshard\pratica\ejemplo 4\bin\Debug\net9.0\ejemplo 4.dll
+C:\codigo\inter\Cshard\pratica\ejemplo 4\bin\Debug\net9.0\ejemplo 4.pdb
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.AssemblyInfoInputs.cache
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.AssemblyInfo.cs
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.csproj.CoreCompileInputs.cache
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.dll
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\refint\ejemplo 4.dll
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.pdb
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ejemplo 4.genruntimeconfig.cache
+C:\codigo\inter\Cshard\pratica\ejemplo 4\obj\Debug\net9.0\ref\ejemplo 4.dll
