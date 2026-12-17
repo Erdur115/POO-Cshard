@@ -1,0 +1,14 @@
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\bin\Debug\net9.0\trabajo2.exe
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\bin\Debug\net9.0\trabajo2.deps.json
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\bin\Debug\net9.0\trabajo2.runtimeconfig.json
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\bin\Debug\net9.0\trabajo2.dll
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\bin\Debug\net9.0\trabajo2.pdb
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.AssemblyInfoInputs.cache
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.AssemblyInfo.cs
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.csproj.CoreCompileInputs.cache
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.dll
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\refint\trabajo2.dll
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.pdb
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\trabajo2.genruntimeconfig.cache
+C:\codigo\inter\Cshard\pratica\trabajo\trabajo2\obj\Debug\net9.0\ref\trabajo2.dll
