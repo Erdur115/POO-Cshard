@@ -1,0 +1,14 @@
+C:\codigo\inter\Cshard\op\bin\Debug\net9.0\op.exe
+C:\codigo\inter\Cshard\op\bin\Debug\net9.0\op.deps.json
+C:\codigo\inter\Cshard\op\bin\Debug\net9.0\op.runtimeconfig.json
+C:\codigo\inter\Cshard\op\bin\Debug\net9.0\op.dll
+C:\codigo\inter\Cshard\op\bin\Debug\net9.0\op.pdb
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.GeneratedMSBuildEditorConfig.editorconfig
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.AssemblyInfoInputs.cache
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.AssemblyInfo.cs
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.csproj.CoreCompileInputs.cache
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.dll
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\refint\op.dll
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.pdb
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\op.genruntimeconfig.cache
+C:\codigo\inter\Cshard\op\obj\Debug\net9.0\ref\op.dll
